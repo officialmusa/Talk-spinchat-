@@ -1,0 +1,44 @@
+
+/certs
+
+# Environment files
+.env
+.env.local
+.env.production
+.env.development
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Uploads (don't commit user uploads)
+uploads/
+var/uploads/
+
+# Certificates (don't commit private keys)
+*.pem
+*.key
+*.crt
+!certs/*.pem
+!certs/*.crt
+
+# Database
+*.db
+*.sqlite
+
+# Temporary files
+tmp/
+temp/
+*.tmp

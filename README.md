@@ -1,1 +1,1 @@
-# Talk-spinchat-
+# Talk Spin Chat api
